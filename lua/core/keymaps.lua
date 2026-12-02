@@ -87,6 +87,18 @@ vim.keymap.set("n", "<Leader>ff", ":Telescope find_files<CR>", opts)
 opts.desc = "Find Word (Telescope)"
 vim.keymap.set("n", "<Leader>fw", ":Telescope live_grep<CR>", opts)
 
+opts.desc = "Find Before Current Word (Vim Searching)"
+vim.keymap.set("n", "<Leader>f#", "#", opts)
+
+opts.desc = "Find Before Current Partial Word (Vim Searching)"
+vim.keymap.set("n", "<Leader>f3", "g#", opts)
+
+opts.desc = "Find Next Current Word (Vim Searching)"
+vim.keymap.set("n", "<Leader>f*", "*", opts)
+
+opts.desc = "Find Next Current Partial Word (Vim Searching)"
+vim.keymap.set("n", "<Leader>f8", "g*", opts)
+
 
 -- Git stuff
 opts.desc = "Open Neogit"
