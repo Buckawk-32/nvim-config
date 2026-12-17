@@ -5,6 +5,12 @@ local opts = { noremap = true, silent = true }
 
 vim.keymap.set({ "n", "v" }, '<Space>', '<Nop>', { silent = true })
 
+vim.keymap.set("n", "gx", "<Nop>", opts)
+vim.keymap.set("n", "#", "<Nop>", opts)
+vim.keymap.set("n", "*", "<Nop>", opts)
+vim.keymap.set("n", "g#", "<Nop>", opts)
+vim.keymap.set("n", "g*", "<Nop>", opts)
+
 
 -- Text stuff
 opts.desc = "Toggle Word Wrap"
